@@ -9,6 +9,12 @@
 __pycache__/
 *.pyc
 
+# Artefatos de build e saídas geradas (o .exe vai no ZIP, não no Git)
+/dist/
+/build/
+/build_log.txt
+/certificados_emitidos/
+
 # Pastas locais que não fazem parte da entrega
 /teste/
 /Material complementar/
